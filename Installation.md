@@ -62,3 +62,5 @@ Cache size set to 320 KBytes
 Cache fill:  0.00% (0 bytes)   
 ICY Info: StreamTitle=''Leaving You (ardj failure edit)' by 'Stefano Mocini'';
 ```
+
+You can use your favorite music player instead of mplayer.  Some music should be playing along with the announcement that the station needs to be configured.
