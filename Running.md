@@ -4,4 +4,12 @@ To run the station, after [[installing the required components|Installation]], y
 2. Create a script that runs the station.
 3. Connect to the audio stream.
 
-The first step is to create the folder for your data.  `ardj` comes pre-configured with a small playlist and some music, just so that you could test it quickly.  But the built in files are deleted as soon as you stop the container.  So you need an "external" folder in your local file system.
+You can simplify this by using a script like this:
+
+```
+#!/bin/sh
+mkdir -p ~/Radio
+exec docker run --rm -p 8000:8000 -v $HOME/Radio:/app/data --name ardj umonkey/ardj:latest
+```
+
+This script will create a folder for your music files, download the ardj container, and run it.
