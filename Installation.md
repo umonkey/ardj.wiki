@@ -3,7 +3,7 @@ The recommended way of running the station is to use the prepackaged Docker cont
 To run the station, use the following command.  If you don't have Docker installed, please read the [official instructions](https://docs.docker.com/get-docker/).  Here's an example for a Linux setup:
 
 ```
-$ docker run --rm --name ardj -p 8000:8000 -v $PWD/data:/app/data umonkey/ardj
+$ docker run --rm --name ardj -p 8000:8000 umonkey/ardj
 
 Populating /app/data with pre-defined files.
 '/app/data.dist/README.md' -> '/app/data/README.md'
@@ -63,4 +63,12 @@ Cache fill:  0.00% (0 bytes)
 ICY Info: StreamTitle=''Leaving You (ardj failure edit)' by 'Stefano Mocini'';
 ```
 
-You can use your favorite music player instead of mplayer.  Some music should be playing along with the announcement that the station needs to be configured.
+You can use your favorite music player instead of mplayer.  Some music should be playing along with the announcement that the station needs to be configured.  This means, that instead of the built in playlists and music, you should add your own.  You should start with creating an empty folder and mounting it to the container, like this:
+
+```
+$ mkdir -p ~/radio
+$ docker run --rm --name ardj -p 8000:8000 -v ~/radio:/app/data umonkey/ardj
+...
+```
+
+Now, the folder `~/radio` will be populated with the example configs and media files, which you can edit and replace to your taste.
