@@ -1,3 +1,5 @@
 - [[Home]]
 - [[Installation]]
 - [[Running]]
+- [[Adding music]]
+- [[Managing]]
