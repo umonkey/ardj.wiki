@@ -1,4 +1,4 @@
-To run the station, after [[installing the required components|Installing]], you need the following:
+To run the station, after [[installing the required components|Installation]], you need the following:
 
 1. Create a folder where your config, playlist, database and music files will live.
 2. Create a script that runs the station.
