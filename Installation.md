@@ -15,8 +15,6 @@ When the container is running, you can connect to the stream and listen to the p
 
 ```
 $ mplayer http://127.0.0.1:8000/music.mp3
-
-> mplayer http://127.0.0.1:8000/music.mp3
 MPlayer 1.3.0 (Debian), built with gcc-9 (C) 2000-2016 MPlayer Team
 do_connect: could not connect to socket
 connect: No such file or directory
