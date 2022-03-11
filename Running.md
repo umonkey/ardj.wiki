@@ -19,3 +19,5 @@ $ mplayer http://127.0.0.1:8000/music.mp3
 ```
 
 You should now hear some music and announcements that you need to configure the station.
+
+Next: [[Adding music]].
