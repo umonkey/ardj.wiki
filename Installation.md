@@ -41,3 +41,5 @@ $ docker run --rm --name ardj -p 8000:8000 -v ~/radio:/app/data umonkey/ardj
 ```
 
 Now, the folder `~/radio` will be populated with the example configs and media files, which you can edit and replace according to your taste.
+
+Next: [[Running the station|Running]].
