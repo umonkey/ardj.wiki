@@ -12,4 +12,8 @@ mkdir -p ~/Radio
 exec docker run --rm -p 8000:8000 -v $HOME/Radio:/app/data --name ardj umonkey/ardj:latest
 ```
 
-This script will create a folder for your music files, download the ardj container, and run it.
+This script will create a folder for your music files, download the ardj container, and run it.  When the station is running, you can connect to it with your favorite music player, like this:
+
+```
+$ mplayer http://127.0.0.1:8000/music.mp3
+```
