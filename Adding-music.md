@@ -1,0 +1,1 @@
+If you follow the setup instructions, then your music should live in folder `~/Radio/music`.
